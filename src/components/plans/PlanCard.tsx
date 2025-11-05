@@ -28,7 +28,7 @@ const PlanCard: React.FC<PlanCardProps> = ({ result, rank }) => {
     >
       {/* Best Match Badge */}
       {isRecommended && (
-        <div className="absolute top-4 right-4 bg-yellow-400 text-yellow-900 px-4 py-2 rounded-full font-bold text-sm flex items-center gap-2 z-10">
+        <div className="absolute top-6 right-4 bg-yellow-400 text-yellow-900 px-4 py-2 rounded-full font-bold text-sm flex items-center gap-2 z-10">
           <Sparkles className="w-4 h-4" />
           Best Match
         </div>
